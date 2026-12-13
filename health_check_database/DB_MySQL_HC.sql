@@ -1,9 +1,9 @@
 
 -- |------------------------------------------------------------------------------------|
--- |                           DB_MySQL_HC By IT邦德                                       |
+-- |                           DB_MySQL_HC                                              |
 -- |------------------------------------------------------------------------------------|
 -- | DATABASE : MySQL                                                                   |
--- | AUTHOR   : jeames 公众号：IT邦德
+-- | AUTHOR   : 公众号：IT邦德
 -- | FILE     : DB_MySQL_HC.sql                                                         |
 -- | CLASS    : Database Administration                                                 |
 -- | PURPOSE  : This SQL script provides a detailed report (in HTML format)             |
